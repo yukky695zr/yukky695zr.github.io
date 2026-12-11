@@ -8,7 +8,6 @@ export const profile = {
 	email: "ua.hz33.200291@gmail.com",
 	github: "https://github.com/yukky695zr",
 	linkedin: "https://www.linkedin.com/in/hiroyuki-aida-45a44242b/",
-	twitter: "https://x.com/yukki695",
 	resumeUrl: "/resume.pdf",
 	avatarUrl: "",
 };
